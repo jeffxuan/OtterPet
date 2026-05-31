@@ -1,0 +1,12 @@
+.DS_Store
+._*
+
+.build/
+build/
+dist/
+tmp/
+
+*.xcuserstate
+*.swp
+*.swo
+

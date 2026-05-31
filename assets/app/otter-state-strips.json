@@ -1,0 +1,44 @@
+{
+  "idle": {
+    "file": "otter-idle-strip.png",
+    "frames": 6,
+    "fps": 5,
+    "cellWidth": 192,
+    "cellHeight": 208
+  },
+  "waiting": {
+    "file": "otter-waiting-strip.png",
+    "frames": 6,
+    "fps": 6,
+    "cellWidth": 192,
+    "cellHeight": 208
+  },
+  "thinking": {
+    "file": "otter-thinking-strip.png",
+    "frames": 6,
+    "fps": 7,
+    "cellWidth": 192,
+    "cellHeight": 208
+  },
+  "success": {
+    "file": "otter-success-strip.png",
+    "frames": 6,
+    "fps": 8,
+    "cellWidth": 192,
+    "cellHeight": 208
+  },
+  "failed": {
+    "file": "otter-failed-strip.png",
+    "frames": 6,
+    "fps": 4,
+    "cellWidth": 192,
+    "cellHeight": 208
+  },
+  "music": {
+    "file": "otter-music-strip.png",
+    "frames": 6,
+    "fps": 7,
+    "cellWidth": 192,
+    "cellHeight": 208
+  }
+}

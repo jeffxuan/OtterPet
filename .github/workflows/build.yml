@@ -1,0 +1,30 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift build
+        run: swift build
+      - name: Verify document flow
+        run: bash tools/verify_document_flow.sh
+      - name: Verify music intents
+        run: bash tools/verify_music_intents.sh
+      - name: Verify light intents
+        run: bash tools/verify_light_intents.sh
+      - name: Build app bundle
+        run: bash tools/build_app_bundle.sh
+      - name: Package release zip
+        run: bash tools/package_release.sh 0.1.0
+      - name: Upload app artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OtterPet-macOS
+          path: |
+            dist/OtterPet-0.1.0-macOS.zip
+            dist/OtterPet-0.1.0-macOS.zip.sha256
