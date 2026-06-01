@@ -105,7 +105,3 @@ See [NOTICE.md](NOTICE.md) for third-party asset notes.
 
 See [docs/RELEASE_NOTES_v0.1.0.md](docs/RELEASE_NOTES_v0.1.0.md).
 
-## Promotion
-
-See [docs/MARKETING_PLAN.md](docs/MARKETING_PLAN.md).
-
